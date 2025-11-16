@@ -1,0 +1,105 @@
+{
+  "products": [
+    {
+      "id": "0001",
+      "name": "iPhone 15 Pro Max 256GB",
+      "price": 34990000,
+      "unit": "máy",
+      "category": "iPhone",
+      "barcode": "1111111111111",
+      "status": true,
+      "images": []
+    },
+    {
+      "id": "0002",
+      "name": "MacBook Air 13\" M3 512GB",
+      "price": 37990000,
+      "unit": "máy",
+      "category": "Mac",
+      "barcode": "2222222222222",
+      "status": true,
+      "images": []
+    },
+    {
+      "id": "0003",
+      "name": "AirPods Pro 2 USB-C",
+      "price": 6490000,
+      "unit": "bộ",
+      "category": "Tai nghe & Loa",
+      "barcode": "3333333333333",
+      "status": true,
+      "images": []
+    }
+  ],
+  "inventory": [
+    {
+      "productId": "0001",
+      "stock": 15
+    },
+    {
+      "productId": "0002",
+      "stock": 8
+    },
+    {
+      "productId": "0003",
+      "stock": 40
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "S01",
+      "name": "Apple Việt Nam",
+      "phone": "028-1234-5678",
+      "address": "Tòa nhà Viettel, TP.HCM"
+    },
+    {
+      "id": "S02",
+      "name": "Nhà phân phối AAR",
+      "phone": "024-9876-5432",
+      "address": "Quận Cầu Giấy, Hà Nội"
+    }
+  ],
+  "employees": [
+    {
+      "id": "E01",
+      "name": "Quản trị viên",
+      "username": "admin",
+      "password": "admin123",
+      "role": "Quản trị",
+      "cccd": "012345678901",
+      "birthday": "1995-01-01",
+      "avatar": ""
+    },
+    {
+      "id": "E02",
+      "name": "Nhân viên kho",
+      "username": "kho1",
+      "password": "password123",
+      "role": "Kho",
+      "cccd": "098765432109",
+      "birthday": "1998-03-15",
+      "avatar": ""
+    }
+  ],
+  "purchaseOrders": [
+    {
+      "id": "PO0001",
+      "supplierId": "S01",
+      "date": "2025-01-05T10:00:00+07:00",
+      "items": [
+        {
+          "id": 1,
+          "productName": "iPhone 15 Pro Max 256GB",
+          "category": "iPhone",
+          "quantity": 10
+        },
+        {
+          "id": 2,
+          "productName": "MacBook Air 13\" M3 512GB",
+          "category": "Mac",
+          "quantity": 5
+        }
+      ]
+    }
+  ]
+}
